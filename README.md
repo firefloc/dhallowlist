@@ -24,7 +24,30 @@ Prevent DH generation/loading on non-target dimensions (often a source of overhe
 - `minecraft:the_end`
 - `aether:the_aether`
 
-### Runtime override
+### Config file (recommended)
+
+Config path:
+
+`config/dh-dimension-allowlist.txt`
+
+Format:
+- one dimension ID per line
+- or comma-separated IDs on a single line
+- lines starting with `#` are comments
+
+Example:
+
+```txt
+# DH Dimension Allowlist
+minecraft:overworld
+minecraft:the_nether
+minecraft:the_end
+aether:the_aether
+```
+
+If the file is missing, it is auto-created with default values.
+
+### Runtime override (higher priority)
 
 JVM property:
 
@@ -52,7 +75,7 @@ Format:
 - restart the server
 
 4. Verify in logs:
-- `[DHAllowlist] Enabled dimensions: [...]`
+- `[DHAllowlist] Enabled dimensions (source: ...): [...]`
 - optional `[DHAllowlist] Blocking DH for dimension [...]`
 
 ### Release v0.0
@@ -88,7 +111,30 @@ Eviter la generation/lecture DH sur des dimensions non souhaitees (souvent sourc
 - `minecraft:the_end`
 - `aether:the_aether`
 
-### Configuration runtime
+### Fichier de configuration (recommande)
+
+Chemin de config:
+
+`config/dh-dimension-allowlist.txt`
+
+Format:
+- un id de dimension par ligne
+- ou plusieurs ids separes par des virgules sur une ligne
+- les lignes commencant par `#` sont des commentaires
+
+Exemple:
+
+```txt
+# DH Dimension Allowlist
+minecraft:overworld
+minecraft:the_nether
+minecraft:the_end
+aether:the_aether
+```
+
+Si le fichier n'existe pas, il est cree automatiquement avec les valeurs par defaut.
+
+### Configuration runtime (prioritaire)
 
 Override de l'allowlist via propriete JVM:
 
@@ -116,7 +162,7 @@ Format:
 - redemarrer le serveur
 
 4. Verifier dans les logs:
-- presence de `[DHAllowlist] Enabled dimensions: [...]`
+- presence de `[DHAllowlist] Enabled dimensions (source: ...): [...]`
 - presence eventuelle de `[DHAllowlist] Blocking DH for dimension [...]`
 
 ### Release v0.0

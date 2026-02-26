@@ -10,6 +10,14 @@ public class DhAllowlistMod implements ModInitializer {
 
     @Override
     public void onInitialize() {
-        LOGGER.info("[DHAllowlist] Enabled dimensions: [{}]", DhDimensionAllowlist.describeAllowedDimensions());
+        LOGGER.info(
+                "[DHAllowlist] Enabled dimensions (source: {}): [{}]",
+                DhDimensionAllowlist.describeSource(),
+                DhDimensionAllowlist.describeAllowedDimensions()
+        );
+        LOGGER.info(
+                "[DHAllowlist] Config file path: [{}] (used when no JVM override is provided).",
+                DhDimensionAllowlist.describeConfigPath()
+        );
     }
 }
