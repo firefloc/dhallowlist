@@ -1,0 +1,1 @@
+0e3ed65b67b5fe730f7ec711a3a93540ba69f68cc41308374306e46933461471  releases/v0.0/dh-dimension-allowlist-0.0.jar

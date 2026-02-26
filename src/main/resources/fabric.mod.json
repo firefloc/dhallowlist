@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "dh_dimension_allowlist",
+  "version": "${version}",
+  "name": "DH Dimension Allowlist",
+  "description": "Server-side DH allowlist for Overworld/Nether/End/Aether by default.",
+  "authors": ["firefloc"],
+  "license": "All rights reserved",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "org.firefloc.dhallowlist.DhAllowlistMod"
+    ]
+  },
+  "mixins": [
+    "dh_dimension_allowlist.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
